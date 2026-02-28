@@ -5,3 +5,6 @@
 /?
 /BUGS*
 /TODO*
+
+/dist-electron/
+/release/
